@@ -39,7 +39,7 @@ public class ReportService {
         finalBuilder.buildPart(ReportBuilder.collectResults(allBuildersSnapshot));
         System.out.println(finalBuilder.getResult());
 
-        pool.shutdown();
         pool.awaitTermination();
+        pool.shutdown();
     }
 }
